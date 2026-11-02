@@ -62,13 +62,14 @@ etc…
 
 ## Other Activities related to Academics
 
-- Developed the website Symposium for NOREMIA Project (not yet public)
+- Developed the website Symposium for NOREMIA Project
+    - [Symposium on Non-Reversible Monte Carlo and its Applications](https://csp.web.nitech.ac.jp/pages/events/2026-NOREMIA-symposium/)
     - [NOREMIA Project](https://tokyo.office.cnrs.fr/research/noremia/): Non-Reversible Markov chains, Implementations and Applications
 
 - Writing & Code:
     - [Zenn](https://zenn.dev/masa0902dev): technical articles in English and Japanese
     - [GitHub](https://github.com/masa0902dev?tab=repositories): tools I developed for personal use and I published
 
-- Developed the web service [Prediction of the Number of Heat-Related Patients (熱中症搬送者数予測サイト)"](https://heatstroke.jp/) in [HIRATA LAB](https://cem.web.nitech.ac.jp/hilab/)
+- Developed the web service [Prediction of the Number of Heat-Related Patients (熱中症搬送者数予測サイト)](https://heatstroke.jp/) in [HIRATA LAB](https://cem.web.nitech.ac.jp/hilab/)
 
 - Developed the website [Reina Miyagawa Lab](https://miyagawa-lab.vercel.app)
