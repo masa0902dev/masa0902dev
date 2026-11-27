@@ -22,6 +22,8 @@
 ## Research Activities
 
 ### 2026
+- Gave an poster presentation at the [NOREMIA Symposium 2026](https://csp.web.nitech.ac.jp/pages/events/2026-NOREMIA-symposium/) in Nagoya (P14)
+
 - Gave an oral presentation at the [JPS2026 Annual Meeting (Physical Society of Japan)](https://www.jps.or.jp/activities/meetings/annual/annual-index.php) in Tokyo (15aM1321-6)
 
 - Participated in the [Condensed Matter Physics Summer School 2026](https://cmpss.jp/ss2026/) in Kumamoto
