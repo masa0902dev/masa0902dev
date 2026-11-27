@@ -22,6 +22,10 @@
 ## Research Activities
 
 ### 2026
+- Scheduled to give a poster presentation at the [YITP workshop From Glasses to Life: Non-equilibrium Physics of Complex Matter](https://indico.yukawa.kyoto-u.ac.jp/event/90/) in Kyoto (P1-10)
+
+- Scheduled to give a poster presentation at the [40th Annual Congress of Molecular Simulation](https://pub.confit.atlas.jp/ja/event/mssj40) in Fukuoka (B-156P)
+
 - Gave an poster presentation at the [NOREMIA Symposium 2026](https://csp.web.nitech.ac.jp/pages/events/2026-NOREMIA-symposium/) in Nagoya (P14)
 
 - Gave an oral presentation at the [JPS2026 Annual Meeting (Physical Society of Japan)](https://www.jps.or.jp/activities/meetings/annual/annual-index.php) in Tokyo (15aM1321-6)
