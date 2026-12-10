@@ -24,7 +24,12 @@
 ### 2026
 - Scheduled to give a poster presentation at the [YITP workshop From Glasses to Life: Non-equilibrium Physics of Complex Matter](https://indico.yukawa.kyoto-u.ac.jp/event/90/) in Kyoto (P1-10)
 
-- Scheduled to give a poster presentation at the [40th Annual Congress of Molecular Simulation](https://pub.confit.atlas.jp/ja/event/mssj40) in Fukuoka (B-156P)
+- Give a poster presentation at the [MSSJ2026 (40th Annual Meeting of the Molecular Simulation Society of Japan)](https://pub.confit.atlas.jp/ja/event/mssj40) in Fukuoka (B-156P)
+    - **🥇 Student Presentation Award of the Molecular Simulation
+Society of Japan**
+    - **MSSJ: Japan's largest conference dedicated to molecular simulation**
+    - 🌐 [Official webpage about the prize](https://mol-sim.jp/soc/student-prize/)
+    - 🌐 Press Release from my college will be published soon.
 
 - Gave an poster presentation at the [NOREMIA Symposium 2026](https://csp.web.nitech.ac.jp/pages/events/2026-NOREMIA-symposium/) in Nagoya (P14)
 
@@ -34,7 +39,7 @@
 
 - Gave a poster presentation at the [**CCP2026** (XXXVII **IUPAP** Conference on Computational Physics)](https://ccp2026.kr/) in Seoul (P-T01-0107)
     - **🥇 Best Poster Award**
-    - **CCP…The world's largest international conference on computational physics, organized by IUPAP**
+    - **CCP: world's largest international conference dedicated to computational physics, organized by IUPAP**
     - 🌐 [Press Release from my college](https://www.nitech.ac.jp/campus/news/14233.html)
 
 - Participated in the [Spring School on Computational Physics 2026](https://compphysschool.github.io/2026/) in Okinawa
