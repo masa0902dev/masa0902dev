@@ -1,12 +1,12 @@
 # Research Interests の元データ (公開される). 上から順に表示される.
 # 文字列は "..." で囲む. 空行は編集用の区切りで, 表示には影響しない.
 
-- "fluid dynamics"
-- "glass dynamics and relaxation"
-- "active matter (e.g., ABP, Vicsek model)"
+- "Fluid dynamics"
+- "Glass dynamics and relaxation"
+- "Active matter (e.g., ABP, Vicsek model)"
 
-- "monte carlo"
+- "Monte Carlo"
 - "ECMC (Event-Chain Monte Carlo)"
 
-- "algorithmic improvement"
-- "highly scalable thread and process parallelization"
+- "Algorithmic improvement"
+- "Highly scalable thread and process parallelization"

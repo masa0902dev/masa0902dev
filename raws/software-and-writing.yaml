@@ -1,7 +1,7 @@
-# Other Activities related to Academics の元データ (公開される). 上から順に表示される.
+# Research-Related Software & Writing の元データ (公開される). 上から順に表示される.
 # text と details は "..." で囲み, Markdownで書く. details は省略可.
 
-- text: "Developed the website Symposium for NOREMIA Project"
+- text: "Developed the symposium website for the NOREMIA Project"
   details:
     - "[Symposium on Non-Reversible Monte Carlo and its Applications](https://csp.web.nitech.ac.jp/pages/events/2026-NOREMIA-symposium/)"
     - "[NOREMIA Project](https://tokyo.office.cnrs.fr/research/noremia/): Non-Reversible Markov chains, Implementations and Applications"
@@ -9,7 +9,7 @@
 - text: "Writing & Code:"
   details:
     - "[Zenn](https://zenn.dev/masa0902dev): technical articles in English and Japanese"
-    - "[GitHub](https://github.com/masa0902dev?tab=repositories): tools I developed for personal use and I published"
+    - "[GitHub](https://github.com/masa0902dev?tab=repositories): publicly available tools I developed"
 
 - text: "Developed the web service [Prediction of the Number of Heat-Related Patients (熱中症搬送者数予測サイト)](https://heatstroke.jp/) in [HIRATA LAB](https://cem.web.nitech.ac.jp/hilab/)"
 

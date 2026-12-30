@@ -1,0 +1,4 @@
+# Publications の元データ (公開される). 上から順に表示される.
+# text と details は '...' か "..." で囲み, Markdownで書く. details は省略可.
+
+- text: 'N. Murase, **M. Miwa**, and M. Isobe, "Software prefetch optimization for event-driven molecular dynamics of hard particles," *Int. J. Mod. Phys. C*, 2750188 (2026). [DOI](https://doi.org/10.1142/S0129183127501889) / [arXiv](https://arxiv.org/abs/2612.19905)'
