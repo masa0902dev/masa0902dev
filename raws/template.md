@@ -16,7 +16,7 @@
 - Extracting Dynamical Properties from Monte Carlo Methods
 - Lifted Markov Chain Monte Carlo
 
-<img width="654" height="168" alt="hard-disk systems" src="https://github.com/user-attachments/assets/f6003178-7fe1-473c-9c32-9066138a3a8d" />
+<img width="654" height="168" alt="hard-disk systems" src="raws/hard-disk-systems.png" />
 
 <br />
 
