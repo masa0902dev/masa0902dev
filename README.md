@@ -26,12 +26,13 @@ updated_at: 2026-12-30
 
 ## Research Activities
 
+<!-- BEGIN research-activities (generated from research-activities.yaml) -->
+
 ### 2026
 - Gave a poster presentation at the [YITP workshop From Glasses to Life: Non-equilibrium Physics of Complex Matter](https://indico.yukawa.kyoto-u.ac.jp/event/90/) in Kyoto (P1-10)
 
 - Gave a poster presentation at the [MSSJ2026 (40th Annual Meeting of the Molecular Simulation Society of Japan)](https://pub.confit.atlas.jp/ja/event/mssj40) in Fukuoka (B-156P)
-    - **🥇 Student Presentation Award of the Molecular Simulation
-Society of Japan**
+    - **🥇 Student Presentation Award of the Molecular Simulation Society of Japan**
     - **MSSJ: Japan's largest conference dedicated to molecular simulation**
     - 🌐 [Official webpage about the prize](https://mol-sim.jp/soc/student-prize/)
     - 🌐 Press Release from my university will be published soon.
@@ -57,6 +58,8 @@ Society of Japan**
 - Participated in the [KOBE HPC Summer School 2025](http://www.eccse.kobe-u.ac.jp/simulation_school/kobe-hpc-summer-basic-2025/)
 
 - Joined [Isobe-Lab](https://csp.web.nitech.ac.jp/) in Nagoya Institute of Technology
+
+<!-- END research-activities -->
 
 <br />
 <br />

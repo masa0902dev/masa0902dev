@@ -1,0 +1,29 @@
+# Research Activities の元データ (公開される). 上から順に表示される.
+# text と details は "..." で囲み, Markdownで書く. details は省略可.
+# 編集後は scripts/update-github-readme.sh で反映する.
+
+- year: 2026
+  activities:
+    - text: "Gave a poster presentation at the [YITP workshop From Glasses to Life: Non-equilibrium Physics of Complex Matter](https://indico.yukawa.kyoto-u.ac.jp/event/90/) in Kyoto (P1-10)"
+    - text: "Gave a poster presentation at the [MSSJ2026 (40th Annual Meeting of the Molecular Simulation Society of Japan)](https://pub.confit.atlas.jp/ja/event/mssj40) in Fukuoka (B-156P)"
+      details:
+        - "**🥇 Student Presentation Award of the Molecular Simulation Society of Japan**"
+        - "**MSSJ: Japan's largest conference dedicated to molecular simulation**"
+        - "🌐 [Official webpage about the prize](https://mol-sim.jp/soc/student-prize/)"
+        - "🌐 Press Release from my university will be published soon."
+    - text: "Gave an poster presentation at the [NOREMIA Symposium 2026](https://csp.web.nitech.ac.jp/pages/events/2026-NOREMIA-symposium/) in Nagoya (P14)"
+    - text: "Gave an oral presentation at the [JPS2026 Annual Meeting (Physical Society of Japan)](https://www.jps.or.jp/activities/meetings/annual/annual-index.php) in Tokyo (15aM1321-6)"
+    - text: "Participated in the [Condensed Matter Physics Summer School 2026](https://cmpss.jp/ss2026/) in Kumamoto"
+    - text: "Gave a poster presentation at the [**CCP2026** (XXXVII **IUPAP** Conference on Computational Physics)](https://ccp2026.kr/) in Seoul (P-T01-0107)"
+      details:
+        - "**🥇 Best Poster Award**"
+        - "**CCP: world's largest international conference dedicated to computational physics, organized by IUPAP**"
+        - "🌐 [Press Release from my university](https://www.nitech.ac.jp/campus/news/14233.html)"
+    - text: "Participated in the [Spring School on Computational Physics 2026](https://compphysschool.github.io/2026/) in Okinawa"
+
+- year: 2025
+  activities:
+    - text: "Gave a poster presentation at the [Soft Matter Research Meeting 2025](https://softmatter.xsrv.jp/) in Kyoto (P2-28)"
+    - text: "Conducted research at [Discrete Event Simulation Research Team](https://www.r-ccs.riken.jp/research/labs/desrt/), [RIKEN](https://www.r-ccs.riken.jp/outreach/schools/20250723-20251225/)"
+    - text: "Participated in the [KOBE HPC Summer School 2025](http://www.eccse.kobe-u.ac.jp/simulation_school/kobe-hpc-summer-basic-2025/)"
+    - text: "Joined [Isobe-Lab](https://csp.web.nitech.ac.jp/) in Nagoya Institute of Technology"
