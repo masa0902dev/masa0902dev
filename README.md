@@ -34,7 +34,7 @@ updated_at: 2026-12-30
 Society of Japan**
     - **MSSJ: Japan's largest conference dedicated to molecular simulation**
     - 🌐 [Official webpage about the prize](https://mol-sim.jp/soc/student-prize/)
-    - 🌐 Press Release from my college will be published soon.
+    - 🌐 Press Release from my university will be published soon.
 
 - Gave an poster presentation at the [NOREMIA Symposium 2026](https://csp.web.nitech.ac.jp/pages/events/2026-NOREMIA-symposium/) in Nagoya (P14)
 
@@ -45,7 +45,7 @@ Society of Japan**
 - Gave a poster presentation at the [**CCP2026** (XXXVII **IUPAP** Conference on Computational Physics)](https://ccp2026.kr/) in Seoul (P-T01-0107)
     - **🥇 Best Poster Award**
     - **CCP: world's largest international conference dedicated to computational physics, organized by IUPAP**
-    - 🌐 [Press Release from my college](https://www.nitech.ac.jp/campus/news/14233.html)
+    - 🌐 [Press Release from my university](https://www.nitech.ac.jp/campus/news/14233.html)
 
 - Participated in the [Spring School on Computational Physics 2026](https://compphysschool.github.io/2026/) in Okinawa
 
