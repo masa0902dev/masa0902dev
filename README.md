@@ -37,7 +37,7 @@ updated_at: 2026-12-30 17:21 GMT+9
     - 🌐 [Official webpage about the prize](https://mol-sim.jp/soc/student-prize/)
     - 🌐 Press Release from my university will be published soon.
 
-- Gave an poster presentation at the [NOREMIA Symposium 2026](https://csp.web.nitech.ac.jp/pages/events/2026-NOREMIA-symposium/) in Nagoya (P14)
+- Gave a poster presentation at the [NOREMIA Symposium 2026](https://csp.web.nitech.ac.jp/pages/events/2026-NOREMIA-symposium/) in Nagoya (P14)
 
 - Gave an oral presentation at the [JPS2026 Annual Meeting (Physical Society of Japan)](https://www.jps.or.jp/activities/meetings/annual/annual-index.php) in Tokyo (15aM1321-6)
 
